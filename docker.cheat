@@ -9,3 +9,10 @@ docker run -d \
   -p 5432:5432 \
   -v pgdata:/var/lib/postgresql/data \
   postgres:16
+
+% docker
+
+# Run a bash shell in a running container
+docker exec -it <container_name> bash
+
+$ container_name: docker ps | tail -r --- --column 1 --delimiter '\s\s+'
