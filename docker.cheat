@@ -1,4 +1,6 @@
-# Create a temporary Postgres database.
+% docker, postgres
+
+# Create a temporary Postgres database
 docker run -d \
   --name postgres \
   -e POSTGRES_PASSWORD=postgres \
