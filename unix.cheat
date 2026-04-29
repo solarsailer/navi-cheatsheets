@@ -7,3 +7,8 @@ du -sh <path> | awk '$1 ~ /M|G/ && $1+0 >= 5' | sort -h
 
 # Display filesizes in tree format with a specified level of depth in current dir (or other dir if specified)
 eza --tree --level=<level> --long --total-size --sort=size 
+
+% unix, ssh
+
+# Copy a ssh public key to a remote host
+ssh-copy-id -i <path>.pub <user>@<host>
