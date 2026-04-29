@@ -1,0 +1,9 @@
+% unix
+
+# Display filesizes larger than 5MB in directory (or subdirectories with a wildcard)
+du -sh <path> | awk '$1 ~ /M|G/ && $1+0 >= 5' | sort -h 
+
+% unix, eza
+
+# Display filesizes in tree format with a specified level of depth in current dir (or other dir if specified)
+eza --tree --level=<level> --long --total-size --sort=size 
