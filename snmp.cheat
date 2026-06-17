@@ -1,0 +1,10 @@
+% snmp
+
+# Get SNMP data from a host using SNMPv3
+snmpwalk -v3 -u <username> -l authPriv -a SHA -A '<auth_password>' -x AES -X '<priv_password>' <host>
+
+# Get SNMP data from a host using SNMPv2
+snmpwalk -v2c -c '<community>' <host>
+
+# Get SNMP data from a host using SNMPv1
+snmpwalk -v1 -c '<community>' <host>
